@@ -1,0 +1,21 @@
+// Import Tabler SCSS
+@import "@tabler/core/scss/tabler.scss";
+@import "@tabler/core/scss/tabler-flags.scss";
+@import "@tabler/core/scss/tabler-payments.scss";
+@import "@tabler/core/scss/tabler-vendors.scss";
+@import "@tabler/icons-webfont/dist/tabler-icons.css";
+
+// Import DataTables
+@import "datatables.net-dt/css/dataTables.dataTables.css";
+
+// Custom Overrides
+body {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+// Custom UI/UX: Disable text selection and change cursor to default on non-interactive labels/headings
+.page-title, .card-title, .form-label, th, .navbar-brand, .brand-text, .nav-link-title, .badge {
+    user-select: none;
+    cursor: default;
+}
