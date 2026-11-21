@@ -25,7 +25,9 @@
     "dependencies": {
         "@tabler/icons-webfont": "^3.44.0",
         "bootstrap-datepicker": "^1.10.1",
+        "choices.js": "^11.2.4",
         "datatables.net-bs5": "^2.3.8",
-        "select2": "^4.1.0-rc.0"
+        "quill": "^2.0.3",
+        "quill-table-better": "^1.2.3"
     }
 }

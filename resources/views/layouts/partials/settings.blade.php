@@ -25,21 +25,21 @@
             <div class="card-body">
                 <div class="mb-3">
                     <label class="form-label">{{ __('Mode Tampilan') }}</label>
-                    <select class="form-select no-select2" id="layout-mode">
+                    <select class="form-select no-choices" id="layout-mode">
                         <option value="sidebar">{{ __('Sidebar') }}</option>
                         <option value="navbar">{{ __('Navbar Horizontal') }}</option>
                     </select>
                 </div>
                 <div class="mb-3" id="sidebar-position-group">
                     <label class="form-label">{{ __('Posisi Sidebar') }}</label>
-                    <select class="form-select no-select2" id="sidebar-position">
+                    <select class="form-select no-choices" id="sidebar-position">
                         <option value="left">{{ __('Kiri') }}</option>
                         <option value="right">{{ __('Kanan') }}</option>
                     </select>
                 </div>
                 <div class="mb-3">
                     <label class="form-label">{{ __('Lebar Konten') }}</label>
-                    <select class="form-select no-select2" id="content-width">
+                    <select class="form-select no-choices" id="content-width">
                         <option value="boxed">{{ __('Kotak (Lebih Rapi)') }}</option>
                         <option value="fluid">{{ __('Penuh (Layar Lebar)') }}</option>
                     </select>

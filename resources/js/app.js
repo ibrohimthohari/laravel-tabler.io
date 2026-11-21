@@ -15,3 +15,6 @@ window.Swal = Swal;
 import { ajaxGet,ajaxPost } from './helpers/ajaxHelper.js';
 window.ajaxGet = ajaxGet;
 window.ajaxPost = ajaxPost;
+
+import './helpers/choicesHelper.js';
+import './helpers/quillHelper.js';
